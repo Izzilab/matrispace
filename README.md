@@ -78,5 +78,4 @@ MatriSpace is licensed under the [GNU General Public License version 3](LICENSE)
 You may use, modify, and redistribute the software under the terms of this license.
 The software is provided without warranty.
 
-Third-party code retains its original copyright and license notices, including the
-ScType-derived functions licensed under GPL-3.0.
+Third-party code retains its original copyright and license notices.
