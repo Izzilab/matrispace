@@ -10,8 +10,7 @@ Authors@R: c(
            comment = c(ORCID = "0000-0002-4269-2699")),
     person("Alexandra", "Naba", role = "aut",
            comment = c(ORCID = "0000-0002-0454-7007")),
-    person("University of Oulu", role = "cph"),
-    person("Boston University", role = "cph")
+    person("MatriSpace authors", role = "cph")
     )
 Description: R package companion to MatriSpace for identification and
     visualization of spatially-resolved extracellular matrix gene expression
@@ -19,7 +18,7 @@ Description: R package companion to MatriSpace for identification and
     including matrisome scoring, ECM niche annotation, differential expression,
     spatial statistics, matrisome-pair co-expression scoring, and visualization for
     Seurat and SpatialExperiment objects.
-License: GPL (>= 3) + file LICENSE
+License: GPL-3
 URL: https://Theayomideo.github.io/matrispace, https://github.com/Theayomideo/matrispace,
     https://github.com/izzilab/matrispace,
     https://izzilab-matrispace.share.connect.posit.cloud/

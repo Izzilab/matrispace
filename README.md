@@ -3,7 +3,7 @@
 <!-- badges: start -->
 [![R-CMD-check](https://github.com/Theayomideo/matrispace/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/Theayomideo/matrispace/actions/workflows/R-CMD-check.yaml)
 [![Lifecycle: experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
-[![License: GPL (>= 3)](https://img.shields.io/badge/license-GPL%20(%3E%3D%203)-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 <!-- badges: end -->
 
 R package companion to [MatriSpace](https://github.com/Theayomideo/matrispace-app) for identifying, quantifying, and interpreting spatially-resolved extracellular matrix (ECM) gene expression patterns in spatial transcriptomics data.
@@ -69,3 +69,14 @@ See the package vignettes for full differential-expression, matrisome-pair co-ex
 - [MatriSpace app repository](https://github.com/Theayomideo/matrispace-app)
 - [The Matrisome Project](https://sites.google.com/uic.edu/matrisome/home)
 - [MatriCom](https://github.com/Izzilab/MatriCom)
+
+## License
+
+Copyright (c) 2026 MatriSpace authors.
+
+MatriSpace is licensed under the [GNU General Public License version 3](LICENSE).
+You may use, modify, and redistribute the software under the terms of this license.
+The software is provided without warranty.
+
+Third-party code retains its original copyright and license notices, including the
+ScType-derived functions licensed under GPL-3.0.
