@@ -52,86 +52,103 @@
 </nav><div class="container template-home">
 <div class="row">
   <main id="main" class="col-md-9"><div class="section level1">
-<div class="page-header"><h1 id="matrispace">matrispace<a class="anchor" aria-label="anchor" href="#matrispace"></a>
+<div class="page-header"><h1 id="matrispace-identification-and-visualization-of-spatially-resolved-ecm-gene-expression-patterns-in-health-and-disease">MatriSpace: Identification and visualization of spatially-resolved ECM gene expression patterns in health and disease<a class="anchor" aria-label="anchor" href="#matrispace-identification-and-visualization-of-spatially-resolved-ecm-gene-expression-patterns-in-health-and-disease"></a>
 </h1></div>
-<!-- badges: start -->
-
-<p>R package companion to <a href="https://github.com/Theayomideo/matrispace-app" class="external-link">MatriSpace</a> for identifying, quantifying, and interpreting spatially-resolved extracellular matrix (ECM) gene expression patterns in spatial transcriptomics data.</p>
-<p>If you use <code>matrispace</code> in your publications, please cite our paper: <strong>doi</strong> <a href="https://doi.org/10.1242/jcs.264998" class="external-link">10.1242/jcs.264998</a></p>
-<p><a href="https://doi.org/10.1242/jcs.264998" class="external-link"><img src="https://img.shields.io/badge/Paper-Journal_of_Cell_Science-red" alt="Badge"></a></p>
-<p>The <a href="https://izzilab-matrispace.share.connect.posit.cloud/" class="external-link">online MatriSpace app</a> provides an interactive interface over 240 curated datasets (180 cancer and 60 healthy tissue sections) and user uploads. The <code>matrispace</code> package exposes the same workflow in R for scripted analyses, custom modeling, and figure generation.</p>
+<p><a href="https://orcid.org/0000-0003-4303-0181" class="external-link">Ayomide Oshinjo</a> 1, <a href="https://orcid.org/0009-0003-5996-5181" class="external-link">Daiqing Chen</a> 2, <a href="https://orcid.org/0000-0001-5551-8032" class="external-link">Petar B. Petrov</a> 1,3, <a href="https://orcid.org/0000-0002-9960-4917" class="external-link">Valerio Izzi</a> 1,3*, <a href="https://orcid.org/0000-0002-4796-5614" class="external-link">Alexandra Naba</a> 2,4*</p>
+<ol style="list-style-type: decimal">
+<li>Faculty of Biochemistry and Molecular Medicine, University of Oulu, Oulu, FI-90014, Finland</li>
+<li>Department of Physiology and Biophysics, University of Illinois Chicago, Chicago, IL 60612, USA</li>
+<li>Infotech Institute, University of Oulu, Oulu, FI-90014, Finland</li>
+<li>University of Illinois Cancer Center, Chicago, IL 60612, USA</li>
+</ol>
+<p>* equally-contributing corresponding authors</p>
+<hr>
+<ul>
+<li>MatriSpace features an intuitive graphical user interface implemented in R Shiny.</li>
+<li>The online version of MatriSpace, supporting both user uploads and a collection of 240 pre-processed datasets, is available and <strong>ready-to-use</strong> at <a href="https://izzilab-matrispace.share.connect.posit.cloud/" class="external-link uri">https://izzilab-matrispace.share.connect.posit.cloud/</a>
+</li>
+<li>This repository contains the <strong>offline version</strong> of MatriSpace for local use with user-uploaded data (no dataset size restrictions). See <a href="#installation">Installation</a> instructions below.</li>
+<li>The <a href="analyses/"><code>analyses/</code></a> folder contains the manuscript case studies, UCell score benchmark, and SHG–CosMx collagen validation.</li>
+<li>Large inputs for the UCell and SHG–CosMx analyses are available from <a href="https://doi.org/10.5281/zenodo.22231956" class="external-link">Zenodo (doi:10.5281/zenodo.22231956)</a>.</li>
+<li>If you use MatriSpace in your publications, please cite our paper: <strong>doi</strong> <a href="https://doi.org/10.1242/jcs.264998" class="external-link">10.1242/jcs.264998</a>
+</li>
+</ul>
+<p><a href="https://izzilab-matrispace.share.connect.posit.cloud/" class="external-link"><img src="https://img.shields.io/badge/MatriSpace-Online-blue" alt="Badge"></a> <a href="#installation"><img src="https://img.shields.io/badge/Installation-info-green" alt="Badge"></a> <a href="analyses/breast-case-study/"><img src="https://img.shields.io/badge/Case_study-script-orange" alt="Badge"></a> <a href="https://doi.org/10.5281/zenodo.22231956" class="external-link"><img src="https://img.shields.io/badge/Reproducibility_data-Zenodo-blue" alt="Badge"></a> <a href="https://doi.org/10.1242/jcs.264998" class="external-link"><img src="https://img.shields.io/badge/Paper-Journal_of_Cell_Science-red" alt="Badge"></a> <a href="https://github.com/Theayomideo/matrispace-app/releases/tag/v1.0" class="external-link"><img src="https://img.shields.io/badge/Release-v1.0-green" alt="Badge"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPLv3-blue.svg" alt="License: GPL v3"></a></p>
+<ul>
+<li>Authors and maintainers: <a href="https://www.oulu.fi/en/research-groups/izzi-group" class="external-link">Izzi Lab</a> and <a href="https://naba.lab.uic.edu/" class="external-link">Naba Lab for ECM Research</a> (✉️ <a href="mailto:matrisomeproject@gmail.com" class="email">matrisomeproject@gmail.com</a>)</li>
+<li>This work was supported by the following grants (green: Naba Lab; blue: Izzi Lab):</li>
+</ul>
+<p><a href="https://commonfund.nih.gov/HuBMAP" class="external-link"><img src="https://img.shields.io/badge/HuBMAP-U01HG012680-lightgreen" alt="Badge"></a> <a href="https://www.cancer.gov/about-nci/organization/cssi/research/imat" class="external-link"><img src="https://img.shields.io/badge/IMAT-R21CA261642-lightgreen" alt="Badge"></a> <a href="https://www.cares-eu.org/" class="external-link"><img src="https://img.shields.io/badge/EU-CARES_HORIZON--MSCA--2022--SE--01--01-lightblue" alt="Badge"></a> <a href="https://syopasaatio.fi/" class="external-link"><img src="https://img.shields.io/badge/CFF-2023--2024-lightblue" alt="Badge"></a> <a href="https://www.oulu.fi/en/research/creating-better-health-our-digital-health-knowhow" class="external-link"><img src="https://img.shields.io/badge/DigiHealth-Oulu_University/Infotech-lightblue" alt="Badge"></a> <a href="https://sigridjuselius.fi/" class="external-link"><img src="https://img.shields.io/badge/Sigrid_Jus%C3%A9lius-260193-lightblue" alt="Badge"></a></p>
 <div class="section level2">
 <h2 id="motivation">Motivation<a class="anchor" aria-label="anchor" href="#motivation"></a>
 </h2>
-<p>The extracellular matrix is a spatially organized signaling environment that shapes tissue architecture, niche identity, inflammation, fibrosis, and tumor progression. Spatial transcriptomics enables the study of ECM gene expression in its native tissue context, but most general-purpose workflows are not built around matrisome organization or ECM niches. <code>matrispace</code> brings the MatriSpace analytical framework into R so that matrisome-centered analyses can be reproduced and extended in local pipelines.</p>
+<p>The extracellular matrix (ECM) is a complex meshwork of proteins that serves as the master structural organizer of all tissues. Although spatial transcriptomics enables the study of ECM gene expression in its native tissue context, existing computational tools are designed primarily for intracellular expression variability and cell-cell signaling, and thus poorly capture the spatial architecture, regional specialization, and niche-specific deployment of ECM components.</p>
+<p>MatriSpace is a computational framework designed to identify, quantify, and interpret spatial expression patterns of matrisome genes, ECM gene sets, and ECM-defined niches from spatial transcriptomics data. It focuses on the spatial organization, co-localization, and regional coordination of matrisome components, as well as their relationships with non-matrisome genes across entire tissue sections.</p>
+</div>
+<div class="section level2">
+<h2 id="graphical-abstract">Graphical Abstract<a class="anchor" aria-label="anchor" href="#graphical-abstract"></a>
+</h2>
+<div class="float">
+<img src="https://raw.githubusercontent.com/Theayomideo/matrispace-app/main/inst/app/www/graphical_abstract.svg" alt="MatriSpace graphical abstract"><div class="figcaption">MatriSpace graphical abstract</div>
+</div>
 </div>
 <div class="section level2">
 <h2 id="workflow">Workflow<a class="anchor" aria-label="anchor" href="#workflow"></a>
 </h2>
-<p>The package follows the same three stages as the MatriSpace web application: <strong>data input</strong>, <strong>matrisome profiling</strong>, and <strong>feature analysis</strong>.</p>
+<p>MatriSpace operates through three analytical stages: <strong>Data Input</strong>, <strong>Matrisome Profiling</strong>, and <strong>Feature Analysis</strong>.</p>
 <div class="section level3">
-<h3 id="data-input">Data input<a class="anchor" aria-label="anchor" href="#data-input"></a>
+<h3 id="data-input">Data Input<a class="anchor" aria-label="anchor" href="#data-input"></a>
 </h3>
-<p>Accepts <code>Seurat</code> objects directly and converts <code>SpatialExperiment</code> objects via <code><a href="reference/convert_spe_to_seurat.html">convert_spe_to_seurat()</a></code>. <code><a href="reference/prepare_object.html">prepare_object()</a></code> standardizes gene symbols, computes matrisome signatures, and classifies each spot into an ECM niche.</p>
+<p>MatriSpace accepts Seurat objects (<code>.rds</code>) or SpatialExperiment objects (<code>.rds</code>), ensuring compatibility with both Seurat and Bioconductor ecosystems. Upon loading, uploaded datasets undergo automated preprocessing including gene symbol standardization, matrisome gene set scoring, and ECM niche classification.</p>
+<p>The <a href="https://izzilab-matrispace.share.connect.posit.cloud/" class="external-link">online version</a> supports both user uploads and a curated collection of 240 pre-processed 10x Visium datasets from public repositories (10x Genomics, HTAN, GEO, Zenodo), including cancer samples (n = 180) and healthy tissues (n = 60).</p>
 </div>
 <div class="section level3">
-<h3 id="matrisome-profiling">Matrisome profiling<a class="anchor" aria-label="anchor" href="#matrisome-profiling"></a>
+<h3 id="matrisome-profiling">Matrisome Profiling<a class="anchor" aria-label="anchor" href="#matrisome-profiling"></a>
 </h3>
-<ul>
-<li>
-<code><a href="reference/score_matrisome.html">score_matrisome()</a></code> — UCell scores for the six matrisome categories and curated subfamilies (Basement Membrane, Laminins, Matricellular, Mucins, Peri-vascular ECM).</li>
-<li>
-<code><a href="reference/annotate_ecm_niches.html">annotate_ecm_niches()</a></code> — ECM niche classification (e.g. Interstitial, Basement membrane), with continuous per-spot niche scores.</li>
-<li>
-<code><a href="reference/score_matrisome_pair_coexpression.html">score_matrisome_pair_coexpression()</a></code> / <code><a href="reference/find_matrisome_pair_enrichment.html">find_matrisome_pair_enrichment()</a></code> — spatial co-expression of unique heterotypic MatriComDB pairs in which at least one member is a matrisome gene.</li>
-</ul>
+<p>All analyses are stratified by a user-selected annotation variable (e.g., cell type labels, clusters, or pathologist-defined regions). The matrisome profiling workflow computes expression scores for <strong>6 matrisome categories</strong> (Glycoproteins, Collagens, Proteoglycans, ECM Regulators, Secreted Factors, ECM-affiliated), <strong>4 subcategories</strong> (Perivascular, Hemostasis, Elastic fibers, Growth-factor binding), and <strong>4 matrisome gene families</strong> (Laminins, Matricellular proteins, Syndecans, Glypicans).</p>
+<p>Results are presented as spatial distribution maps and hotspot maps, each accompanied by spatial autocorrelation statistics.</p>
+<p><strong>ECM niche classification.</strong> Each spot is classified into Interstitial or Basement membrane ECM niches. Niche assignments and per-spot niche scores are visualized on an interactive spatial viewer.</p>
+<p><strong>Spatial co-expression of matrisome pairs.</strong> Unique heterotypic pairs from <a href="https://github.com/Izzilab/MatriCom" class="external-link">MatriComDB</a>, in which at least one member is a matrisome gene, are evaluated across adjacent spots and summarized within ECM niches. Results are visualized as interactive heatmaps and volcano plots.</p>
 </div>
 <div class="section level3">
-<h3 id="feature-analysis">Feature analysis<a class="anchor" aria-label="anchor" href="#feature-analysis"></a>
+<h3 id="feature-analysis">Feature Analysis<a class="anchor" aria-label="anchor" href="#feature-analysis"></a>
 </h3>
-<ul>
-<li>Spatial visualization: <code><a href="reference/plot_spatial_feature.html">plot_spatial_feature()</a></code>, <code><a href="reference/plot_matrisome.html">plot_matrisome()</a></code>, <code><a href="reference/plot_spatial_blend.html">plot_spatial_blend()</a></code>, <code><a href="reference/plot_lisa.html">plot_lisa()</a></code>.</li>
-<li>Local spatial association: <code><a href="reference/compute_lisa.html">compute_lisa()</a></code>.</li>
-<li>Global spatial autocorrelation: <code><a href="reference/compute_morans_i.html">compute_morans_i()</a></code>.</li>
-<li>Differential expression:
-<ul>
-<li>
-<code><a href="reference/find_spatially_corrected_ecm_markers.html">find_spatially_corrected_ecm_markers()</a></code> — within-sample, two-stage Wilcoxon screen followed by a <code>spaMM</code> Matérn spatial mixed model.</li>
-<li>
-<code>find_ecm_de_samples(pseudobulk = TRUE)</code> — cross-sample pseudobulk testing with <code>DESeq2</code>, with optional cluster and blocking adjustment.</li>
-</ul>
-</li>
-</ul>
+<p>Users may interrogate specific features using a two-level selection system. The primary feature can be a matrisome gene or gene set, while the optional secondary feature may be any detected gene or matrisome gene set. Outputs include spatial feature maps, expression distributions across annotation groups, co-expression blend plots, and local indicators of spatial association (LISA) maps.</p>
+<p>All results are exportable as plots and tables, and processed Seurat objects can be downloaded for further analysis.</p>
 </div>
 </div>
 <div class="section level2">
 <h2 id="installation">Installation<a class="anchor" aria-label="anchor" href="#installation"></a>
 </h2>
-<p>Requires R (&gt;= 4.1.0).</p>
-<div class="sourceCode" id="cb1"><pre class="downlit sourceCode r">
-<code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/utils/install.packages.html" class="external-link">install.packages</a></span><span class="op">(</span><span class="st">"pak"</span><span class="op">)</span></span>
-<span><span class="fu">pak</span><span class="fu">::</span><span class="fu"><a href="https://pak.r-lib.org/reference/pak.html" class="external-link">pak</a></span><span class="op">(</span><span class="st">"Theayomideo/matrispace"</span><span class="op">)</span></span></code></pre></div>
+<p>MatriSpace is distributed as a Docker image and an R package. The offline version supports user-uploaded data only; the pre-processed dataset collection is available exclusively through the <a href="https://izzilab-matrispace.share.connect.posit.cloud/" class="external-link">online version</a>.</p>
+<div class="section level3">
+<h3 id="docker-recommended">Docker (recommended)<a class="anchor" aria-label="anchor" href="#docker-recommended"></a>
+</h3>
+<p>Requires <a href="https://docs.docker.com/get-started/get-docker/" class="external-link">Docker Desktop</a> to be installed and running.</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" tabindex="-1"></a><span class="ex">docker</span> pull ghcr.io/theayomideo/matrispace-app:main</span>
+<span id="cb1-2"><a href="#cb1-2" tabindex="-1"></a><span class="ex">docker</span> run <span class="at">-p</span> 3838:3838 ghcr.io/theayomideo/matrispace-app:main</span></code></pre></div>
+<p>Once the container is running, open <a href="http://localhost:3838" class="external-link uri">http://localhost:3838</a> in your browser.</p>
 </div>
-<div class="section level2">
-<h2 id="quick-start">Quick start<a class="anchor" aria-label="anchor" href="#quick-start"></a>
-</h2>
+<div class="section level3">
+<h3 id="r-package">R Package<a class="anchor" aria-label="anchor" href="#r-package"></a>
+</h3>
+<p>Requires <a href="https://cran.r-project.org/" class="external-link">R</a> (&gt;= 4.3.3).</p>
 <div class="sourceCode" id="cb2"><pre class="downlit sourceCode r">
-<code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://Theayomideo.github.io/matrispace">matrispace</a></span><span class="op">)</span></span>
-<span></span>
-<span><span class="va">seurat_obj</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/readRDS.html" class="external-link">readRDS</a></span><span class="op">(</span><span class="st">"my_visium_data.rds"</span><span class="op">)</span></span>
-<span><span class="va">seurat_obj</span> <span class="op">&lt;-</span> <span class="fu"><a href="reference/prepare_object.html">prepare_object</a></span><span class="op">(</span><span class="va">seurat_obj</span><span class="op">)</span></span>
-<span><span class="va">seurat_obj</span> <span class="op">&lt;-</span> <span class="fu"><a href="reference/score_matrisome.html">score_matrisome</a></span><span class="op">(</span><span class="va">seurat_obj</span><span class="op">)</span></span>
-<span><span class="va">seurat_obj</span> <span class="op">&lt;-</span> <span class="fu"><a href="reference/annotate_ecm_niches.html">annotate_ecm_niches</a></span><span class="op">(</span><span class="va">seurat_obj</span><span class="op">)</span></span></code></pre></div>
-<p>See the package vignettes for full differential-expression, matrisome-pair co-expression, and spatial-statistics examples.</p>
+<code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/utils/install.packages.html" class="external-link">install.packages</a></span><span class="op">(</span><span class="st">"pak"</span><span class="op">)</span></span>
+<span><span class="fu">pak</span><span class="fu">::</span><span class="fu"><a href="https://pak.r-lib.org/reference/pkg_install.html" class="external-link">pkg_install</a></span><span class="op">(</span><span class="st">"Theayomideo/matrispace-app"</span><span class="op">)</span></span>
+<span><span class="fu">matrispace.app</span><span class="fu">::</span><span class="fu">run_app</span><span class="op">(</span><span class="op">)</span></span></code></pre></div>
+</div>
 </div>
 <div class="section level2">
-<h2 id="see-also">See also<a class="anchor" aria-label="anchor" href="#see-also"></a>
+<h2 id="see-also">See Also<a class="anchor" aria-label="anchor" href="#see-also"></a>
 </h2>
 <ul>
-<li><a href="https://izzilab-matrispace.share.connect.posit.cloud/" class="external-link">MatriSpace web app</a></li>
-<li><a href="https://github.com/Theayomideo/matrispace-app" class="external-link">MatriSpace app repository</a></li>
-<li><a href="https://sites.google.com/uic.edu/matrisome/home" class="external-link">The Matrisome Project</a></li>
-<li><a href="https://github.com/Izzilab/MatriCom" class="external-link">MatriCom</a></li>
+<li>
+<a href="https://sites.google.com/uic.edu/matrisome/home" class="external-link">The Matrisome Project</a>: an open-access resource sharing protocols, tools, and datasets to support ECM research.</li>
+<li>
+<a href="https://github.com/Izzilab/MatriCom" class="external-link">MatriCom</a> and <a href="https://github.com/Izzilab/MatriCom" class="external-link">MatriComDB</a>: a tool and curated database for inferring ECM communication systems from scRNA-seq data.</li>
+<li>
+<a href="https://naba.lab.uic.edu/" class="external-link">Naba Lab for ECM Research</a> (<a href="https://github.com/Matrisome/" class="external-link">@GitHub</a>) and <a href="https://www.oulu.fi/en/research-groups/izzi-group" class="external-link">Izzi Lab</a> (<a href="https://github.com/izzilab" class="external-link">@GitHub</a>)</li>
 </ul>
 </div>
 <div class="section level2">
@@ -177,14 +194,7 @@
 </ul>
 </div>
 
-<div class="dev-status">
-<h2 data-toc-skip>Dev status</h2>
-<ul class="list-unstyled">
-<li><a href="https://github.com/Theayomideo/matrispace/actions/workflows/R-CMD-check.yaml" class="external-link"><img src="https://github.com/Theayomideo/matrispace/actions/workflows/R-CMD-check.yaml/badge.svg" alt="R-CMD-check"></a></li>
-<li><a href="https://lifecycle.r-lib.org/articles/stages.html#experimental" class="external-link"><img src="https://img.shields.io/badge/lifecycle-experimental-orange.svg" alt="Lifecycle: experimental"></a></li>
-<li><a href="LICENSE"><img src="https://img.shields.io/badge/License-GPLv3-blue.svg" alt="License: GPL v3"></a></li>
-</ul>
-</div>
+
 
   </aside>
 </div>
