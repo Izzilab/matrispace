@@ -43,7 +43,7 @@ MatriSpace is a computational framework designed to identify, quantify, and inte
 
 ## Graphical Abstract
 
-![MatriSpace graphical abstract](inst/app/www/graphical_abstract.svg)
+![MatriSpace graphical abstract](https://raw.githubusercontent.com/Theayomideo/matrispace-app/main/inst/app/www/graphical_abstract.svg)
 
 ## Workflow
 
