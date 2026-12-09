@@ -24,6 +24,7 @@
 [![Badge](https://img.shields.io/badge/Reproducibility_data-Zenodo-blue)](https://doi.org/10.5281/zenodo.22231956)
 [![Badge](https://img.shields.io/badge/Paper-Journal_of_Cell_Science-red)](https://doi.org/10.1242/jcs.264998)
 [![Badge](https://img.shields.io/badge/Release-v1.0-green)](https://github.com/Theayomideo/matrispace-app/releases/tag/v1.0)
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 
 * Authors and maintainers: [Izzi Lab](https://www.oulu.fi/en/research-groups/izzi-group) and [Naba Lab for ECM Research](https://naba.lab.uic.edu/) (✉️ <matrisomeproject@gmail.com>)
 * This work was supported by the following grants (green: Naba Lab; blue: Izzi Lab):
